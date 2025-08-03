@@ -1,0 +1,31 @@
+.Swimlane-column {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin: 0 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.Swimlane-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 16px;
+  padding: 12px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  color: #495057;
+}
+
+.Swimlane-dragColumn {
+  min-height: calc(100vh - 200px);
+  overflow-y: auto;
+  background-color: #ffffff;
+  padding: 16px 8px;
+  border-radius: 4px;
+  border: 2px dashed #dee2e6;
+}
+
+.Swimlane-dragColumn:hover {
+  border-color: #adb5bd;
+}
